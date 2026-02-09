@@ -1,0 +1,52 @@
+/* BUTTON ROW */
+.btn-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+/* WISHLIST HEART */
+.wishlist-btn {
+  width: 42px;
+  height: 42px;
+  border: 2px solid #e63946;
+  background: #fff;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #e63946;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+.wishlist-btn:hover {
+  background: #ffe5e8;
+  transform: scale(1.08);
+}
+
+/* ADD TO CART BUTTON */
+.add-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #ff3d68, #ff7a8a);
+  color: #fff;
+  border: none;
+  padding: 10px 0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+  background: linear-gradient(135deg, #e11d48, #ff4d6d);
+  box-shadow: 0 6px 16px rgba(225, 29, 72, 0.35);
+  transform: translateY(-2px);
+}
+
+.add-btn:active {
+  transform: scale(0.97);
+}

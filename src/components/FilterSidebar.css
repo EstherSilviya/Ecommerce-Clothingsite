@@ -1,0 +1,30 @@
+/* Layout */
+.shop-layout {
+  display: flex;
+}
+
+/* FIXED SIDEBAR */
+.filter-sidebar {
+  position: fixed;
+  top: 0;                  /* change if header exists */
+  left: 0;
+
+  width: 260px;
+  height: 100vh;
+
+  padding: 15px;
+  border-right: 1px solid #ddd;
+  background: #fff;
+
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+/* PRODUCTS SCROLL AREA */
+.products-scroll {
+  margin-left: 260px;
+  padding: 20px;
+
+  height: 100vh;
+  overflow-y: auto;
+}

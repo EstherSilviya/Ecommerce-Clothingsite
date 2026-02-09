@@ -1,0 +1,15 @@
+.jean-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.jean-container h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.jean-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
